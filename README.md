@@ -50,3 +50,5 @@ That is one million orders per day, about 12 per second on average. Ask about th
 ## Debrief
 
 Draw a box around the authority for each decision. Explain why an old seat map can be tolerable, why an old ownership check is dangerous and how a report tells its reader that data is incomplete. Try the [partner exercise](https://github.com/piripiriai/mock-interview-kit) next.
+
+Try explaining the trade-off in 90 seconds. Pick a follow-up from the [interview question bank](https://github.com/piripiriai/interview-questions) or browse the [PiriPiri AI](https://piripiriai.com/) [practice library](https://piripiriai.github.io/).
